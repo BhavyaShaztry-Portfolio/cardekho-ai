@@ -19,7 +19,7 @@ export default function App() {
     setError(null);
     setResults(null);
     try {
-      const res = await fetch("http://127.0.0.1:8000/recommend", {
+      const res = await fetch("https://cardekho-ai-production.up.railway.app/recommend", {
         method: "POST",
         headers: { "Content-Type": "application/json" },
         body: JSON.stringify(prefs),
